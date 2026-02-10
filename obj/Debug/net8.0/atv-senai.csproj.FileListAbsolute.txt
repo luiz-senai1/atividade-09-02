@@ -12,3 +12,4 @@ C:\Users\159347624\Documents\atv-senai\obj\Debug\net8.0\refint\atv-senai.dll
 C:\Users\159347624\Documents\atv-senai\obj\Debug\net8.0\atv-senai.pdb
 C:\Users\159347624\Documents\atv-senai\obj\Debug\net8.0\atv-senai.genruntimeconfig.cache
 C:\Users\159347624\Documents\atv-senai\obj\Debug\net8.0\ref\atv-senai.dll
+C:\Users\159347624\Documents\atv-senai\obj\Debug\net8.0\atv-senai.sourcelink.json

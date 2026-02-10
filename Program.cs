@@ -289,28 +289,144 @@
 
 // Leia idades até que seja digitado um valor negativo e informe a média das idades.
 
-Console.WriteLine("Insira idades");
-int idade = int.Parse(Console.ReadLine());
-int soma = 0;
-while(idade > 0)
-{
-    Console.WriteLine("Insira idades");
-    idade = int.Parse(Console.ReadLine());
-}
+// Console.WriteLine("Insira idades");
+// int idade = int.Parse(Console.ReadLine());
+// int soma = 0;
+// int qtd = 0;
+// while(idade > 0)
+// {
+//     Console.WriteLine("Insira idades");
+//     idade = int.Parse(Console.ReadLine());
+//     soma+=idade;
+//     qtd++;
+// }
+
+// Console.WriteLine($"A média é {soma/qtd}");
 
 // Leia vários números e informe quantos são pares e quantos são ímpares.
+// int par = 0;
+// int impar = 0;
+
+// for (int i = 1; i <= 10; i++)
+// {
+//     Console.WriteLine($"Insira o {i}º número");
+//     int n = int.Parse(Console.ReadLine()!);
+
+//     if (n / 2 == 0)
+//     {
+//         par++;
+//     }
+//     else
+//     {
+//         impar++;
+//     }
+// }
+
+// Console.WriteLine($"{par} são par");
+// Console.WriteLine($"{impar} são impar");
 
 // 6. Desafios de Lógica
 
 // Leia um número e informe se ele é primo.
 
+// Console.WriteLine("Insira um número");
+// int numero = int.Parse(Console.ReadLine());
+
+// int dividido = 0;
+
+// for (int i = 1; i <= numero; i++)
+// {
+//     if (numero % i == 0) dividido++;
+// }
+
+// if (dividido == 2) Console.WriteLine("É primo");
+// else Console.WriteLine("Não é primo");
+
 // Leia um número e calcule o fatorial.
+
+// Console.WriteLine("Insira um número");
+// int numero = int.Parse(Console.ReadLine());
+
+// int soma = numero;
+
+// for (int i = 1; i < numero; i++)
+// {
+//     Console.WriteLine($"{soma *= i}");
+// }
+
+// Console.WriteLine($"O fatorial de {numero} é {soma}");
 
 // Leia uma senha e permita no máximo 3 tentativas.
 
+// Console.WriteLine($"Insira a senha");
+// string senha = Console.ReadLine();
+// int tentativas = 3;
+
+// while (senha != "compremTrufasDoLuiz")
+// {
+//     Console.WriteLine("Errou a senha, tente novamente");
+
+//     Console.WriteLine($"Insira a senha");
+//     senha = Console.ReadLine();
+
+//     if (tentativas == 0)
+//     {
+//         Console.WriteLine("Senha incorreta, e tu bloqueoou, fica 5 minutos ai kkkkkkkkk");
+//         Thread.Sleep(300000);
+//         return;
+//     }
+// }
+
+// if(senha == "compremTrufasDoLuiz") Console.WriteLine("Acesso logado sheeesh"); // só pra ter mais uma camada de verificacao :)
+
 // Simule um caixa eletrônico que permite saques enquanto houver saldo.
 
+// double saldo = 5000;
+
+// while (true)
+// {
+//     Console.WriteLine("Deseja realizar saque? [s/n]");
+//     string opcao = Console.ReadLine();
+
+//     switch (opcao)
+//     {
+//         case "s":
+//             Console.WriteLine("Insira o valor que deseja fazer o saque");
+//             double valor = double.Parse(Console.ReadLine());
+
+//             if (valor < saldo)
+//             {
+//                 saldo -= valor;
+//                 Console.WriteLine("Saldo atual: " + saldo);
+//             }
+//             else
+//             {
+//                 Console.WriteLine("ta muito liso kkkkkkkkkk");
+//                 return;
+//             }
+//             break;
+//         case "n":
+//             Console.WriteLine("Vai fazer kkkkkkkk");
+//             break;
+//         default:
+//             break;
+//     }
+// }
+
 // Leia uma sequência de números e informe qual foi o maior valor digitado.
+
+// int maior = int.MinValue;
+
+// for(int i = 0; i < 10; i++)
+// {
+//     Console.WriteLine($"Digite o {i+1}º valor: ");
+//     int numero = int.Parse(Console.ReadLine());
+
+//     if(numero > maior)
+//     {
+//         maior = numero;
+//     }
+// }
 
 // Calculadora c = new();
 
@@ -346,4 +462,3 @@ while(idade > 0)
 //         return a / b;
 //     }
 // }
-
